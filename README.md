@@ -10,3 +10,5 @@ https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd
 Run `python3 main.py` to print the entry and write it to `entry.txt`.
 
 The entry is a one-line, machine-written warning label.
+
+Bounty: https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8
